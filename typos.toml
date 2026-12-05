@@ -1,0 +1,4 @@
+[files]
+# release-please generates CHANGELOG.md, and typos reads its short commit SHAs as words
+# (1629ba9 is flagged as "ba").
+extend-exclude = ["CHANGELOG.md"]
