@@ -65,7 +65,7 @@ Always go through `mise run` / `mise exec --` so the pinned toolchain is used: m
 | `packaging/`                 | macOS `Info.plist` template, Linux desktop entry                             |
 | `.github/workflows/`         | `develop.yaml` (CI), `release-please.yaml` (release), `build.yaml` (archives) |
 | `mise.toml`                  | Tool versions, tasks and the postinstall hook                                |
-| `deny.toml`, `cog.toml`      | cargo-deny policy, cocogitto commit-msg hook                                 |
+| `deny.toml`, `cog.toml`, `typos.toml` | cargo-deny policy, cocogitto commit-msg hook, typos exclusions |
 
 ## Universal Conventions
 
