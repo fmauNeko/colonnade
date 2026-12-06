@@ -12,7 +12,7 @@ typos = "1.53.0"
 actionlint = "1.7.12"
 zizmor = "1.33.1"
 cargo-deny = "0.22.3"
-"github:taiki-e/cargo-llvm-cov" = "0.9.3"
+"github:taiki-e/cargo-llvm-cov" = "0.9.4"
 
 [hooks]
 postinstall = { task = "hooks" }
